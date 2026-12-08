@@ -4,7 +4,6 @@
 
 ### Cybersecurity Master's Student · Computer Science Graduate
 
-🎓 **Ranked 1st across all eight semesters of my Bachelor's degree**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/soualah-hana-667208386/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hanasoualah@gmail.com)
